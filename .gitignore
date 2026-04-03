@@ -1,0 +1,30 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.sln.docstates
+
+# JUCE / build folders
+Builds/**/x64/Debug/
+Builds/**/x64/Release/
+Builds/**/build/
+build/
+bin/
+out/
+
+# Binaries
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.vst3
+*.component
+*.app
+
+# Temporary/log
+*.log
+*.tmp

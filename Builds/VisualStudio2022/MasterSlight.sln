@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio Version 17
+
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "MasterSlight - Standalone Plugin", "MasterSlight_StandalonePlugin.vcxproj", "{44BB3610-CBC9-7D1C-7DA2-FEEAE85CE60B}"
+	ProjectSection(ProjectDependencies) = postProject
+		{9A4CAD67-B29D-EA95-530C-0F53EBD9D99E} = {9A4CAD67-B29D-EA95-530C-0F53EBD9D99E}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "MasterSlight - VST3", "MasterSlight_VST3.vcxproj", "{3F598433-8A73-9478-64A0-21FFB1D16939}"
+	ProjectSection(ProjectDependencies) = postProject
+		{9A4CAD67-B29D-EA95-530C-0F53EBD9D99E} = {9A4CAD67-B29D-EA95-530C-0F53EBD9D99E}
+		{CA539FC0-B2FA-D58B-8F3B-6092C299B4E9} = {CA539FC0-B2FA-D58B-8F3B-6092C299B4E9}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "MasterSlight - Shared Code", "MasterSlight_SharedCode.vcxproj", "{9A4CAD67-B29D-EA95-530C-0F53EBD9D99E}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "MasterSlight - VST3 Manifest Helper", "MasterSlight_VST3ManifestHelper.vcxproj", "{CA539FC0-B2FA-D58B-8F3B-6092C299B4E9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3F598433-8A73-9478-64A0-21FFB1D16939}.Debug|x64.ActiveCfg = Debug|x64
+		{3F598433-8A73-9478-64A0-21FFB1D16939}.Debug|x64.Build.0 = Debug|x64
+		{3F598433-8A73-9478-64A0-21FFB1D16939}.Release|x64.ActiveCfg = Release|x64
+		{3F598433-8A73-9478-64A0-21FFB1D16939}.Release|x64.Build.0 = Release|x64
+		{44BB3610-CBC9-7D1C-7DA2-FEEAE85CE60B}.Debug|x64.ActiveCfg = Debug|x64
+		{44BB3610-CBC9-7D1C-7DA2-FEEAE85CE60B}.Debug|x64.Build.0 = Debug|x64
+		{44BB3610-CBC9-7D1C-7DA2-FEEAE85CE60B}.Release|x64.ActiveCfg = Release|x64
+		{44BB3610-CBC9-7D1C-7DA2-FEEAE85CE60B}.Release|x64.Build.0 = Release|x64
+		{9A4CAD67-B29D-EA95-530C-0F53EBD9D99E}.Debug|x64.ActiveCfg = Debug|x64
+		{9A4CAD67-B29D-EA95-530C-0F53EBD9D99E}.Debug|x64.Build.0 = Debug|x64
+		{9A4CAD67-B29D-EA95-530C-0F53EBD9D99E}.Release|x64.ActiveCfg = Release|x64
+		{9A4CAD67-B29D-EA95-530C-0F53EBD9D99E}.Release|x64.Build.0 = Release|x64
+		{CA539FC0-B2FA-D58B-8F3B-6092C299B4E9}.Debug|x64.ActiveCfg = Debug|x64
+		{CA539FC0-B2FA-D58B-8F3B-6092C299B4E9}.Debug|x64.Build.0 = Debug|x64
+		{CA539FC0-B2FA-D58B-8F3B-6092C299B4E9}.Release|x64.ActiveCfg = Release|x64
+		{CA539FC0-B2FA-D58B-8F3B-6092C299B4E9}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
